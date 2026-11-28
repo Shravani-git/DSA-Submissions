@@ -1,0 +1,21 @@
+class GFG {
+    public static void main(String[] args) {
+
+        // Code here to declare the variables
+int a=10;
+       float b=12.5f;
+       double c=67;
+       long d=123;
+
+        // variables declaration checking (Please do not change)
+        if (Integer.TYPE.equals(int.class) && Integer.TYPE.equals(int.class) &&
+            Float.TYPE.equals(float.class) && Double.TYPE.equals(double.class) &&
+            Long.TYPE.equals(long.class)) {
+            System.out.println("verified");
+        }
+    }
+}
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
